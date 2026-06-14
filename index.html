@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NayePankh Foundation — Young People Creating Real Change</title>
+  <meta name="description" content="NayePankh Foundation is a youth-led NGO working to support communities through education, relief initiatives, and social impact." />
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://unpkg.com/feather-icons@4.29.1/dist/feather.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="NayePankh Foundation Home">
+       
+        <span class="logo-text">NayePankh</span>
+      </a>
+
+      <!-- Desktop -->
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#hero"   class="nav-link active">Home</a>
+        <a href="#about"  class="nav-link">About</a>
+        <a href="#impact" class="nav-link">Impact</a>
+        <a href="https://pages.razorpay.com/pl_NUcVhpQzK8rI1b/view" target="_blank" class="nav-link donate-link">Donate</a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#hero"   class="mobile-link" onclick="closeMobileMenu()">Home</a>
+      <a href="#about"  class="mobile-link" onclick="closeMobileMenu()">About</a>
+      <a href="#impact" class="mobile-link" onclick="closeMobileMenu()">Impact</a>
+      <a href="https://pages.razorpay.com/pl_NUcVhpQzK8rI1b/view" target="_blank" class="mobile-link donate-mobile" onclick="closeMobileMenu()">Donate</a>
+    </div>
+  </header>
+
+
+
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+
+    
+      <div class="hero-copy fade-up">
+        <span class="eyebrow">Youth-Led · Community-Driven</span>
+        <h1 class="hero-heading">
+          It's that easy<br />to bring a Smile<br />
+          <span class="accent-word">On Their Faces</span>
+        </h1>
+        <p class="hero-sub">
+          We don't ask for much, just help us with what you can- Be it Money, Skill or Your Time
+        </p>
+        <div class="hero-actions">
+          <a href="https://pages.razorpay.com/pl_NUcVhpQzK8rI1b/view" target="_blank" class="btn btn-primary">Donate Now</a>
+          <a href="#about"  class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+
+     
+      <div class="hero-image-wrap fade-up fade-delay">
+        
+        <div class="hero-img-card">
+          <img
+            src="images/hero-group.avif"
+            alt="NayePankh volunteers working together in the community"
+            class="hero-img"
+            onerror="this.style.display='none'; this.parentElement.classList.add('img-placeholder')"
+          />
+          
+        
+          <div class="hero-badge">
+            <span class="badge-num">4+</span>
+            <span class="badge-text">Years of Impact</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="impact-strip" id="impact">
+    <div class="container">
+      <div class="stats-grid">
+
+        <div class="stat-card fade-up">
+          <span class="stat-num">200K+</span>
+          <span class="stat-label">People Reached</span>
+        </div>
+
+        <div class="stat-card fade-up">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Campaigns</span>
+        </div>
+
+        <div class="stat-card fade-up">
+          <span class="stat-num">100+</span>
+          <span class="stat-label">Volunteers</span>
+        </div>
+
+        <div class="stat-card fade-up">
+          <span class="stat-num">80G</span>
+          <span class="stat-label">Registered NGO</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="why-section" id="about">
+    <div class="container">
+
+      <div class="section-header fade-up">
+        <span class="eyebrow">Our Values</span>
+        <h2 class="section-heading">Why Support NayePankh</h2>
+        <p class="section-sub">
+          Every rupee, every hour, every share — it goes directly toward
+          communities that need it most.
+        </p>
+      </div>
+
+      <div class="why-grid">
+
+        <div class="why-card fade-up">
+          <div class="why-icon" aria-hidden="true">
+            <i data-feather="heart"></i>
+          </div>
+          <h3 class="why-title">Community Driven</h3>
+          <p class="why-text">
+            Every initiative starts from listening. We work with communities,
+            not just for them — because lasting change comes from within.
+          </p>
+        </div>
+
+        <div class="why-card fade-up">
+          <div class="why-icon" aria-hidden="true">
+            <i data-feather="wind"></i>
+          </div>
+          <h3 class="why-title">Youth Led</h3>
+          <p class="why-text">
+            Our volunteers are students and young professionals who bring
+            energy, empathy, and a genuine belief that their generation
+            can do better.
+          </p>
+        </div>
+
+        <div class="why-card fade-up">
+          <div class="why-icon" aria-hidden="true">
+            <i data-feather="shield"></i>
+          </div>
+          <h3 class="why-title">Verified Impact</h3>
+          <p class="why-text">
+            We are 80G registered, transparent about where funds go, and
+            accountable to the people we serve — not just our donors.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="quote-section">
+    <div class="container">
+      <div class="quote-block fade-up">
+
+        <div class="founder-img-wrap">
+          <img
+            src="images/founder-img.avif"
+            alt="Founder of NayePankh Foundation"
+            class="founder-img"
+            onerror="this.style.display='none'; this.parentElement.classList.add('founder-placeholder')"
+          />
+          <div class="placeholder-label small" aria-hidden="true">founder.jpg</div>
+        </div>
+
+        <blockquote class="founder-quote">
+          We started with a small intention to help. Every person reached
+          reminds us why we began.
+        </blockquote>
+
+        <p class="founder-name">Founder, NayePankh Foundation</p>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="donate-section" id="donate">
+    <div class="container">
+      <div class="donate-block fade-up">
+
+        <span class="eyebrow light">Make a Difference Today</span>
+        <h2 class="donate-heading">Be Part of the Change</h2>
+        <p class="donate-sub">
+          Your support, however small, helps us reach one more family,
+          run one more campaign, train one more volunteer.
+        </p>
+
+       
+        <a href="https://pages.razorpay.com/pl_NUcVhpQzK8rI1b/view" target="_blank" class="btn btn-donate" aria-label="Donate to NayePankh Foundation">
+          Donate Now
+          <i data-feather="arrow-right" class="btn-icon" aria-hidden="true"></i>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <span class="logo-text">NayePankh</span>
+        <p class="footer-tagline">Youth-led change, one community at a time.</p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.instagram.com/nayepankhfoundation" target="_blank" class="social-link" aria-label="Instagram">
+          <i data-feather="instagram"></i>
+        </a>
+        <a href="https://x.com/nayepankh" class="social-link" target="_blank" aria-label="Twitter / X">
+          <i data-feather="twitter"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/nayepankh" target="_blank" class="social-link" aria-label="LinkedIn">
+          <i data-feather="linkedin"></i>
+        </a>
+        <a href="https://www.youtube.com/@nayepankhfoundation" target="_blank" class="social-link" aria-label="YouTube">
+          <i data-feather="youtube"></i>
+        </a>
+      </div>
+
+      <div class="footer-meta">
+        <a class="footer-email">
+          contact@nayepankh.com
+        </a>
+        <p class="footer-copy">© 2024 NayePankh Foundation. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
